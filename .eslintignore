@@ -1,0 +1,5 @@
+# ESLint ကို ဒီဖိုင်တွေကို ကျော်သွားဖို့ ပြောခြင်း
+src/lib/dhtmlx/codebase/suite.js
+src/lib/dhtmlx/codebase/suite.min.js
+node_modules
+build

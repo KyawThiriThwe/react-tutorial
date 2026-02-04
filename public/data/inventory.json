@@ -1,0 +1,26 @@
+[
+  { 
+    "barcode": "9780201379624", 
+    "name": "Japanese Face Mask", 
+    "qty": 50, 
+    "price": 1200 
+  },
+  { 
+    "barcode": "Q-002",
+    "name": "USB Cable", 
+    "qty": 10, 
+    "price": 8500 
+  },
+  { 
+    "barcode": "9780201379623", 
+    "name": "Label Printer", 
+    "qty": 5, 
+    "price": 15000 
+  },
+  { 
+    "barcode": "9780201379621", 
+    "name": "Toner Cartridge", 
+    "qty": 8, 
+    "price": 4500 
+  }
+]
